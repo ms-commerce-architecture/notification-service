@@ -25,7 +25,7 @@ public class NotificationService {
         MimeMessagePreparator messagePreparator = mimeMessage -> {
             MimeMessageHelper messageHelper = new MimeMessageHelper(mimeMessage);
             messageHelper.setFrom("anwarbelhassan@gmail.com");
-            messageHelper.setTo("anwarbelhassan@gmail.com");
+            messageHelper.setTo(orderEvent.getEmail());
             messageHelper.setSubject(String.format("Your Order with OrderNumber %s is placed successfully", orderEvent.getOrderNumber()));
             messageHelper.setText(String.format("""
     Hi,
